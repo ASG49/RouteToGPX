@@ -2,7 +2,7 @@
 
 An HTML/JS app that converts a Google Maps directions route into a simplified GPX track with elevation data. Single file, no install, no API keys, runs in any modern browser.
 
-**Version 2.2** · Last updated October 11, 2026 · © 2026 Tony Gozdz · MIT License
+**Version 2.3** · Last updated October 11, 2026 · © 2026 Tony Gozdz · MIT License
 
 **Live app:** https://asg49.github.io/RouteToGPX/
 
